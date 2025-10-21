@@ -1,0 +1,334 @@
+
+.menu a:hover{
+    color: aqua;
+}
+
+.lista2 p{
+    color: brown;
+}
+.lista2 p a:hover{
+    color: white;
+}
+.lista2 a{
+    color: black;
+}
+.lista2 a:hover{
+    background-color: rgb(249, 52, 94);
+    color: white;
+    width: 220px;
+}
+.cursiva {
+
+    color: brown;
+    font-size: 100px;
+    font-family: "Birthstone", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+.delivery {
+    color: rgb(60, 234, 234);
+    font-size: 100px;
+    font-family: "Birthstone", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+body img{
+    width: 500px;
+    height: 400px;
+    opacity: 0.8;
+}
+.container1{
+    background-image: url('../images/fondo_nav_1.jpg');
+    background-size: cover;
+}
+.container1 img{
+    opacity: 50%;
+}
+.taste{
+    background-color: white;
+}
+.boton{
+  margin-left: 500px;
+  padding-left: 375px;
+  padding-bottom: 70px;
+  border-radius: 0%;
+}
+.why{
+    background-color: rgb(214, 214, 214);
+}
+.container2{
+    background-color: rgb(255, 255, 255);
+}
+.ensalada{
+    border-radius: 100%;
+    margin-left: 120px;
+    margin-top: 30px;
+    width: 90px;
+    height: 90px;
+}
+.manzana{
+    
+    border-radius: 100%;
+    margin-top: 350px;
+    margin-right: 40px;
+    width: 120px;
+    height: 120px;
+}
+.jitomate{
+    border-radius: 100%;
+    margin-left: 100px;
+    margin-top: 300px;
+    width: 90px;
+    height: 90px;
+
+}
+.limon{
+    border-radius: 100%;
+    margin-top: 50px;
+    margin-left: 900px;
+    width: 100px;
+    height: 100px;
+}
+.kiwi{
+    border-radius: 100%;
+    margin-left: 370px;
+    width: 100px;
+    height: 100px;
+}
+.lista{
+    color: rgb(2, 203, 244);
+    list-style: none;
+}
+.lista1{
+    color: brown;
+    list-style: none;
+}
+.cursiva1 {
+    color: rgba(165, 42, 42, 0.511);
+    font-size: 150px;
+    font-family: "Tangerine", cursive;
+    font-style: oblique;
+    margin-left: 50px;
+}
+.cursiva2{
+    color: rgba(42, 147, 165, 0.432);
+    font-size: 150px;
+    font-family: "Moon Dance", cursive;
+    font-style: oblique;
+    margin-right: 100px;
+}
+.fondo{
+    background-image: url("../images/fondo.2.jpg");
+    background-size: cover;
+}
+.dias{
+    background-color: white;
+}
+.dias a:hover{
+    color: aqua;
+}
+.imagenes{
+    background-color: white;
+    height: 70px;
+    margin-bottom: 270px;
+}
+.img1{
+    width: 120px;
+    height: 100px;
+    margin-top: 10px;
+    
+}
+.img2{
+    width: 180px;
+    height: 100px;
+    margin-top: 10px;
+    margin-left: 10px;
+}
+.img3{
+    width: 120px;
+    height: 100px;
+    margin-top: 10px;
+    
+}
+.img4{
+    width: 180px;
+    height: 100px;
+    margin-top: 10px;
+    margin-left: 15px;
+    
+}
+.texto{
+    color: rgb(158, 158, 158);
+    margin-left: 80px;
+    font-size: x-small;
+    padding-top: 60px;
+    margin-right: 110px;
+}
+.subtema{
+    margin-right: 227px;
+    color: rgb(62, 62, 62);
+    font-size: small ;
+}
+.duracion{
+    color: gray;
+    background-color: rgb(199, 199, 199);
+    width: 150px;
+    height: 100px;
+    margin-left: 650px;
+}
+.duracion p{
+    color: brown;
+}
+.duracion a:hover{
+    background-color: aqua;
+    color: aliceblue;
+}
+.our{
+    background-color: white;
+}
+.weight {
+    margin-left: 127px;
+}
+.plato{
+    
+    margin-right:100px;
+}
+.galeria{
+    background-color: aqua;
+    height: 200px;
+}
+.kfondo{
+    background-color: rgb(214, 214, 214);
+    background-size: cover;
+}
+.acordeon{
+    padding: 20px;
+    margin: 18px;
+}
+.about {
+    color: rgb(133, 31, 31);
+    font-size: 80px;
+    font-family: "Birthstone", cursive;
+    font-weight: 200;
+    margin-left: 100px;
+
+}
+.acordeonlist{
+    list-style: decimal;
+}
+@media screen and (max-width: 600px) {
+
+  body {
+    margin: 0;
+    padding: 0;
+    font-size: 14px;
+  }
+
+  h2, h3 {
+    text-align: center;
+    font-size: 1.2rem;
+  }
+
+  nav {
+    flex-direction: column;
+    text-align: center;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  nav aside h2 {
+    font-size: 1rem;
+  }
+
+  .navbar-collapse {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  .menu li {
+    margin: 5px 0;
+  }
+
+  .btn {
+    width: 80%;
+    margin: 5px auto;
+  }
+
+  .container1 {
+    padding: 10px;
+    text-align: center;
+  }
+
+  .container1 h2 {
+    font-size: 1.3rem;
+  }
+
+  .btn-group {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    align-items: center;
+  }
+
+  .container2 {
+    position: relative;
+    text-align: center;
+    padding: 10px;
+  }
+
+  .container2 img {
+    width: 80px;
+    height: auto;
+    position: static;
+    margin: 5px;
+  }
+
+  .container2 .row {
+    flex-direction: column;
+  }
+
+  .why .row {
+    flex-direction: column;
+  }
+
+  .why .col {
+    padding: 10px;
+    margin-bottom: 15px;
+  }
+
+  .fondo {
+    padding: 10px;
+  }
+
+  .fondo .row {
+    flex-direction: column;
+  }
+
+  .lista2, .calendario, .texto {
+    width: 100%;
+  }
+
+  .imagenes img {
+    width: 100%;
+    height: auto;
+    margin-bottom: 10px;
+  }
+
+  .kfondo {
+    margin: 0;
+    padding: 15px;
+  }
+
+  .acordeonlist li {
+    font-size: 0.9rem;
+  }
+
+  footer {
+    font-size: 0.8rem;
+    padding: 10px;
+  }
+}
